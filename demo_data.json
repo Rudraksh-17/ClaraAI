@@ -1,0 +1,14 @@
+{
+  "company_name": "Fire Protection Company",
+
+  "pain_points": [
+    "Missing emergency calls",
+    "Calls going to voicemail",
+    "Dispatch team overloaded"
+  ],
+
+  "current_call_handling": "Calls handled manually by staff",
+
+  "services": "unknown",
+  "emergency_definition": "unknown"
+}

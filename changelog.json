@@ -1,0 +1,12 @@
+{
+    "version_update": "v1 -> v2",
+    "updated_fields": [
+        "business_hours",
+        "timezone",
+        "emergency_definition",
+        "routing",
+        "fallback_logic",
+        "after_hours_logic",
+        "integration_constraints"
+    ]
+}

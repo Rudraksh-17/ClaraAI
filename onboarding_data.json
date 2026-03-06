@@ -1,0 +1,26 @@
+{
+  "business_hours": "Mon-Fri 8AM-5PM",
+  "timezone": "PST",
+
+  "emergency_definition": [
+    "sprinkler leak",
+    "fire alarm triggered"
+  ],
+
+  "routing": {
+    "emergency_transfer": "dispatch phone tree"
+  },
+
+  "fallback_logic": {
+    "transfer_timeout_seconds": 60,
+    "notify_dispatch": true
+  },
+
+  "after_hours_logic": {
+    "collect_non_emergency_requests": true
+  },
+
+  "integration_constraints": [
+    "Never create sprinkler jobs in ServiceTrade"
+  ]
+}

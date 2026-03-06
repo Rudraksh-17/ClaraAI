@@ -1,0 +1,4 @@
+streamlit
+whisper
+torch
+sqlite3

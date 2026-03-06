@@ -1,0 +1,5 @@
+Client: Hello, we are SafeFire Protection Services.
+Client: Our business hours are Monday to Friday from 9 AM to 5 PM.
+Client: We handle fire alarm systems and sprinkler maintenance.
+Client: Emergency situations include sprinkler leaks or fire alarms being triggered.
+Client: Emergency calls should be transferred immediately to the dispatch team.
